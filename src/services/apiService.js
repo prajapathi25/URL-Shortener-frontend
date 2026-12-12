@@ -1,6 +1,16 @@
+
 // client/src/services/apiService.js
 
 import axios from 'axios';
+
+const API_URL = import.meta.env.VITE_API_URL;
+
+const api = axios.create({
+  baseURL: API_URL,
+  headers: {
+    'Content-Type': 'application/json',
+  },
+});
 
 /**
  * Create a shortened URL
@@ -13,7 +23,7 @@ export const createShortUrl = async (longUrl) => {
       throw new Error('Please log in to shorten a URL.');
     }
 
-    const response = await axios.post(
+    const response = await api.post(
       '/api/shorten',
       { longUrl },
       {
