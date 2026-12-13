@@ -2,7 +2,7 @@
 
 import axios from 'axios';
 
-const API_URL = '/api/links/';
+const API_URL = import.meta.env.VITE_API_URL;
 
 export const getUserLinks = async (token) => {
   const config = {
