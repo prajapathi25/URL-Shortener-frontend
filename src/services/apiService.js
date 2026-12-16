@@ -24,7 +24,7 @@ export const createShortUrl = async (longUrl) => {
     }
 
     const response = await api.post(
-      '/api/shorten',
+      API_URL+'/shorten',
       { longUrl },
       {
         headers: {
