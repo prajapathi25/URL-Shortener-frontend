@@ -6,7 +6,7 @@ const API_URL = import.meta.env.VITE_API_URL;
 export const registerUser = async (userData) => {
   try {
     const response = await axios.post(
-      `${API_URL}/register`,
+      `${API_URL}/auth/register`,
       userData
     );
 
@@ -37,7 +37,7 @@ export const registerUser = async (userData) => {
 export const loginUser = async (userData) => {
   try {
     const response = await axios.post(
-      `${API_URL}/login`,
+      `${API_URL}/auth/login`,
       userData
     );
 
