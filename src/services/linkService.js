@@ -13,7 +13,7 @@ export const getUserLinks = async (token) => {
 
   try {
     const response = await axios.get(
-      API_URL + 'my-links',
+      API_URL + 'links/my-links',
       config
     );
 
